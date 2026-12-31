@@ -5,9 +5,9 @@
 cask "deskhat" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.1"
-  sha256 arm:   "12328ff35df980b7ee6d3ad9f66654f5efce4ddbf39eb76c3e6f50000b39cb7c",
-         intel: "6021815bf17831c84655a2a807587e69b119bc392fa48cd4aae4b6cb26e7cbd9"
+  version "0.2.0"
+  sha256 arm:   "655964dd9b6c106e7770f8839c26415c0a23ea1150a298c45789b0a575e6da0e",
+         intel: "7cbd5098736e8e6282824adbc2bf3a92390f0683ae17d64b05cb49b5c31a1c38"
 
   url "https://github.com/gadfly666/deskhat/releases/download/v#{version}/deskhat_#{version}_darwin_#{arch}"
   name "deskhat"
